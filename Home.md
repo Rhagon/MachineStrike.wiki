@@ -1,4 +1,4 @@
 # Welcome to the MachineStrike wiki!
 
 ## Guides
-- [User Guide](./User-Guide.md)
+- [User Guide](./User-Guide)
