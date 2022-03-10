@@ -8,7 +8,7 @@ This guide is created for windows users. If you use another os, you might have t
 - [Troubleshooting](#troubleshooting)
 
 ## Requirements
-- Java 17
+- Java 17 + compiler
 - A UTF-8 capable terminal
 
 If you have multiple java versions installed, make sure that java 17 is the version you use in your terminal. You can use the command
