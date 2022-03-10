@@ -1,5 +1,3 @@
-# Machine Strike User Guide
-
 This guide is created for windows users. If you use another os, you might have to change a command or two.
 
 ## Table of content
